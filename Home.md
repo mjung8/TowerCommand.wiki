@@ -1,3 +1,3 @@
 Welcome to the TowerCommand wiki!
 
-Test
+The main purpose of this project is a learning opportunity for the team.
