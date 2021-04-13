@@ -1,5 +1,27 @@
 Some topics to talk about for first meeting. [Based on this article.](https://www.gamasutra.com/blogs/LeandroGonzalez/20160726/277928/How_to_Write_a_Game_Design_Document.php)
 
+##### Table of Contents  
+- [Project Description](#project-description)
+- [Characters](#characters)
+- [Story](#story)
+  * [Theme](#theme)
+- [Story Progression](#story-progression)
+- [Gameplay](#gameplay)
+  * [Goals](#goals)
+  * [User Skills](#user-skills)
+  * [Game Mechanics](#game-mechanics)
+  * [Items and Power-Ups](#items-and-power-ups)
+  * [Progression and Challenge](#progression-and-challenge)
+  * [Losing](#losing)
+- [Art Style](#art-style)
+- [Music and Sounds](#music-and-sounds)
+- [Technical Description](#technical-description)
+- [Marketing and Funding](#marketing-and-funding)
+  * [Demographics](#demographics)
+  * [Platforms and Monetization](#platforms-and-monetization)
+  * [Localization](#localization)
+- [Other Ideas](#other-ideas)
+
 ### Project Description
 
 What is this game? 
