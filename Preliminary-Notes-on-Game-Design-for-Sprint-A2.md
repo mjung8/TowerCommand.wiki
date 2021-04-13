@@ -62,8 +62,23 @@ Sky Force Anniversary
 ### Story Progression
 ### Gameplay
 #### Goals
+Why play the game?
+* get high score
+* per level, defeat enemies to get to next level
+
 #### User Skills
+What are the skills your player needs to master in order to play your game?
+* click/tap to shoot incoming enemies
+* basic math (?)
+* memorize enemy movements
+
 #### Game Mechanics
+* player controls a tower, shoots enemies
+* enemies come towards the tower in a fixed pattern
+* player has health, enemies that are not killed deplete player's health
+* player is rewarded points for killing enemies
+* survive waves of enemies to proceed to next level
+
 #### Items and Power-Ups
 #### Progression and Challenge
 #### Losing
