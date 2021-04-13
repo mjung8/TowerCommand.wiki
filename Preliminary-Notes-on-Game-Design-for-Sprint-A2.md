@@ -29,7 +29,7 @@ What is this game?
 It's heavily based on Missile Command which is unlike the typical shooter because:
 * the player/shooter is in a fixed position
 * there is a limited number of ammo
-* player must strategically shoot the limited ammo to maximize impact of incoming enemy projectiles
+* player must strategically shoot the limited ammo to maximize impact against incoming enemy projectiles
   * this is in contrast to constantly shooting and having to move/dodge incoming bullets
 
 At the same time it's unlike Missile Command and more like the typical shoot 'em up because:
@@ -37,9 +37,24 @@ At the same time it's unlike Missile Command and more like the typical shoot 'em
 * player has limited ammo but more than in the original game
 * there is only one player shooter instead of up to 3
 
-This hybrid idea came as an attempt to make the game unique. 
+It's also more like a tower defense as well but with the player taking control of the single tower. This hybrid idea is an attempt to make the game unique. 
 
 What about making this an idle game? I don't play or particularly enjoy playing Missile Command or shoot 'em ups...so why would I play this? I would only play this if I could be lazy about it (like an idle game).
+
+Some pictures of random games that inspired this:
+
+Original Missile Command
+
+![](https://upload.wikimedia.org/wikipedia/en/8/86/A5200_Missile_Command.png)
+
+Missile Command Recharged
+
+![](https://www.atari.com/wp-content/uploads/2020/03/5-Survive-600x450.jpg)
+
+Sky Force Anniversary
+
+![](https://images.nintendolife.com/screenshots/93690/large.jpg)
+
 
 ### Characters
 ### Story
@@ -53,6 +68,27 @@ What about making this an idle game? I don't play or particularly enjoy playing 
 #### Progression and Challenge
 #### Losing
 ### Art Style
+
+Pop'n TwinBee
+
+![](https://images.nintendolife.com/screenshots/102932/large.jpg)
+
+Kingdom Rush
+
+![](https://cdn.vox-cdn.com/thumbor/PQX4kL9ryeBu2-VyEtAn3g6WwcU=/0x0:2048x1536/1200x800/filters:focal(861x605:1187x931)/cdn.vox-cdn.com/uploads/chorus_image/image/61909233/kingdom_rush_vengeance_05.0.png)
+
+Don't Starve
+
+![](https://cdn.akamai.steamstatic.com/steam/apps/1172860/ss_60f877eb8950aa5b3e84afde6ffe2b77afb3ad47.1920x1080.jpg?t=1590732006)
+
+Previous Prototype (Vector Art)
+
+![](https://user-images.githubusercontent.com/29390525/114599463-23b8b380-9c61-11eb-8818-8351ddb033c8.PNG)
+
+Clicker Heroes
+
+![](https://cdn.cloudflare.steamstatic.com/steam/apps/363970/ss_afe9e0d4f4832de30b9fa3da2ecf7d62e425b35c.1920x1080.jpg?t=1616612782)
+
 ### Music and Sounds
 ### Technical Description
 ### Marketing and Funding
