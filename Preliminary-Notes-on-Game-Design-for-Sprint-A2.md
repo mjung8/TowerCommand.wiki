@@ -41,7 +41,11 @@ It's also more like a tower defense as well but with the player taking control o
 
 What about making this an idle game? I don't play or particularly enjoy playing Missile Command or shoot 'em ups...so why would I play this? I would only play this if I could be lazy about it (like an idle game).
 
-Some pictures of random games that inspired this:
+Some mockups:
+
+![](https://user-images.githubusercontent.com/29390525/114642534-196ad980-9ca2-11eb-9066-1fe8aad9fdbe.png)
+
+Some images from games that inspired this:
 
 Original Missile Command
 
