@@ -1,4 +1,4 @@
-Develop power ups
+# Develop power ups
 - brainstorm ideas for power ups
 - create art assets for various forms of attack
 - implement coding for power ups 
