@@ -5,3 +5,4 @@
 - balance damage range and ammo usage
 - healing?
 - one time use powers ie mega bomb
+- permanent power ups ie additional towers that last until destroyed
