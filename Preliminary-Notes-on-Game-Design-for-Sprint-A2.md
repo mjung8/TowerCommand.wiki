@@ -1,5 +1,19 @@
 Some topics to talk about for first meeting. [Based on this article.](https://www.gamasutra.com/blogs/LeandroGonzalez/20160726/277928/How_to_Write_a_Game_Design_Document.php)
 
+Notes from meeting:
+
+- Minimalist art (avoids copyright issues)
+- Level-based or endless arcade?
+- Powerups and/or upgrades
+  - Start out with one little tower – rain enemies and shoot them, start slower
+  - Powerup for additional tower, spray bullet, or increase blast radius
+- Somewhere in the middle of bullet hell and missile command
+- Slower enemies than now
+- No reload, slower bullet time
+- Landscape
+- Enemies need a pattern for sure
+
+
 ##### Table of Contents  
 - [Project Description](#project-description)
 - [Characters](#characters)
