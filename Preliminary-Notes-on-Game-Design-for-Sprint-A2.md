@@ -2,6 +2,7 @@ Some topics to talk about for first meeting. [Based on this article.](https://ww
 
 Notes from meeting:
 
+- Learn how to develop a game and publish it to market
 - Minimalist art (avoids copyright issues)
 - Level-based or endless arcade?
 - Powerups and/or upgrades
